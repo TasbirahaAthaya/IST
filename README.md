@@ -14,7 +14,7 @@
 ```batch
     setup_environment.bat
 ```
-4. Make sure to download all the required preprocessed data of /PBM/pbmc_data and /mouse/mouse_data. The "dataset_pbmc.ipynb" under PBMC folder contains all the preprocessing steps for PBMC data. Similar preprocessing steps are used for mouse data. Preprocessed data and models can be downloaded from https://doi.org/10.6084/m9.figshare.30811334
+4. Make sure to download all the required preprocessed data of /PBMC/pbmc_data and /mouse/mouse_data. The "dataset_pbmc.ipynb" under PBMC folder contains all the preprocessing steps for PBMC data. Similar preprocessing steps are used for mouse data. Preprocessed data and models can be downloaded from https://doi.org/10.6084/m9.figshare.30811334. Download and keep them in the correct folder.
 5. Now you can run the model test codes, model training codes, or result generation codes from the terminal/command line. The test and training codes include code of two datasets: mouse and PBMC. 
 
 ## Run: Model test codes
